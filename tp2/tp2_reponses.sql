@@ -1,39 +1,60 @@
-USE tp2;
+SELECT ville_nom_reel, ville_population_2012
+FROM villes_france_free
+ORDER BY ville_population_2012 DESC
+LIMIT 10;
 
-SELECT salesman_id, name, city, commission
-FROM salesman
-WHERE city IN ('Paris', 'Rome');
-
-SELECT ord_no, purch_amt, ord_date, customer_id, salesman_id
-FROM orders
-WHERE purch_amt BETWEEN 500 AND 4000
-  AND purch_amt NOT IN (948.50, 1983.43);
-
-INSERT INTO salesman (salesman_id, name, city, commission) VALUES
-(5017, 'OJ Simpsons', 'Florida', 0.15);
-
-SELECT c.cust_name AS client, c.city AS ville_client,
-       s.name AS vendeur, s.city AS ville_vendeur, s.commission
-FROM customer c
-JOIN salesman s ON c.salesman_id = s.salesman_id
-WHERE c.city <> s.city
-  AND s.commission > 0.12;
-
-SELECT o.ord_no, o.ord_date, o.purch_amt,
-       c.cust_name AS client, c.grade,
-       s.name AS vendeur, s.commission
-FROM orders o
-JOIN customer c ON o.customer_id = c.customer_id
-JOIN salesman s ON o.salesman_id = s.salesman_id;
+SELECT ville_nom_reel, ville_surface
+FROM villes_france_free
+ORDER BY ville_surface ASC
+LIMIT 50;
 
 SELECT *
-FROM orders
-NATURAL JOIN customer
-NATURAL JOIN salesman;
+FROM departement
+WHERE departement_code LIKE '97%';
 
-SELECT c.cust_name AS client, c.city AS ville,
-       o.ord_no AS num_commande, o.ord_date AS date_commande,
-       o.purch_amt AS montant
-FROM customer c
-LEFT JOIN orders o ON c.customer_id = o.customer_id
-ORDER BY o.ord_date ASC;
+SELECT v.ville_nom_reel, v.ville_population_2012, d.departement_nom
+FROM villes_france_free v
+JOIN departement d ON v.ville_departement = d.departement_code
+ORDER BY v.ville_population_2012 DESC
+LIMIT 10;
+
+SELECT d.departement_nom, d.departement_code, COUNT(*) AS nb_communes
+FROM villes_france_free v
+JOIN departement d ON v.ville_departement = d.departement_code
+GROUP BY d.departement_code, d.departement_nom
+ORDER BY nb_communes DESC;
+
+SELECT d.departement_nom, d.departement_code, SUM(v.ville_surface) AS superficie
+FROM villes_france_free v
+JOIN departement d ON v.ville_departement = d.departement_code
+GROUP BY d.departement_code, d.departement_nom
+ORDER BY superficie DESC
+LIMIT 10;
+
+SELECT COUNT(*) AS nb_villes_saint
+FROM villes_france_free
+WHERE ville_nom LIKE 'SAINT%';
+
+SELECT ville_nom, COUNT(*) AS nb_occurrences
+FROM villes_france_free
+GROUP BY ville_nom
+HAVING COUNT(*) > 1
+ORDER BY nb_occurrences DESC;
+
+SELECT ville_nom_reel, ville_surface
+FROM villes_france_free
+WHERE ville_surface > (SELECT AVG(ville_surface) FROM villes_france_free)
+ORDER BY ville_surface DESC;
+
+SELECT d.departement_nom, d.departement_code, SUM(v.ville_population_2012) AS population
+FROM villes_france_free v
+JOIN departement d ON v.ville_departement = d.departement_code
+GROUP BY d.departement_code, d.departement_nom
+HAVING population > 2000000
+ORDER BY population DESC;
+
+SET SQL_SAFE_UPDATES = 0;
+
+UPDATE villes_france_free
+SET ville_nom = REPLACE(ville_nom, '-', ' ')
+WHERE ville_nom LIKE 'SAINT-%';
