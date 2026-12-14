@@ -1,0 +1,85 @@
+
+Q1 - 275 artistes (10 premiers) : ['A Cor Do Som', 'AC/DC', 'Aaron Copland & London Symphony Orchestra', 'Aaron Goldberg', 'Academy of St. Martin in the Fields & Sir Neville Marriner', 'Academy of St. Martin in the Fields Chamber Ensemble & Sir Neville Marriner', 'Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair', 'Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart', 'Academy of St. Martin in the Fields, Sir Neville Marriner & William Bennett', 'Accept']
+
+Q2 - 26 artistes commençant par A : ['A Cor Do Som', 'AC/DC', 'Aaron Copland & London Symphony Orchestra', 'Aaron Goldberg', 'Academy of St. Martin in the Fields & Sir Neville Marriner', 'Academy of St. Martin in the Fields Chamber Ensemble & Sir Neville Marriner', 'Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair', 'Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart', 'Academy of St. Martin in the Fields, Sir Neville Marriner & William Bennett', 'Accept', 'Adrian Leaper & Doreen de Feis', 'Aerosmith', "Aerosmith & Sierra Leone's Refugee Allstars", 'Aisha Duo', 'Alanis Morissette', 'Alberto Turco & Nova Schola Gregoriana', 'Alice In Chains', 'Amy Winehouse', 'Anne-Sophie Mutter, Herbert Von Karajan & Wiener Philharmoniker', 'Antal Doráti & London Symphony Orchestra', 'Antônio Carlos Jobim', 'Apocalyptica', 'Aquaman', 'Audioslave', 'Avril Lavigne', 'Azymuth']
+
+Q3 - 10 morceaux les plus longs :
+   Occupation / Precipice : 88.12 min
+   Through a Looking Glass : 84.81 min
+   Greetings from Earth, Pt. 1 : 49.34 min
+   The Man With Nine Lives : 49.28 min
+   Battlestar Galactica, Pt. 2 : 49.27 min
+   Battlestar Galactica, Pt. 1 : 49.21 min
+   Murder On the Rising Star : 48.93 min
+   Battlestar Galactica, Pt. 3 : 48.8 min
+   Take the Celestra : 48.79 min
+   Fire In Space : 48.78 min
+
+Q4 - Morceaux par genre :
+   Rock : 1297
+   Latin : 579
+   Metal : 374
+   Alternative & Punk : 332
+   Jazz : 130
+   TV Shows : 93
+   Blues : 81
+   Classical : 74
+   Drama : 64
+   R&B/Soul : 61
+   Reggae : 58
+   Pop : 48
+   Soundtrack : 43
+   Alternative : 40
+   Hip Hop/Rap : 35
+   Electronica/Dance : 30
+   Heavy Metal : 28
+   World : 28
+   Sci Fi & Fantasy : 26
+   Easy Listening : 24
+   Comedy : 17
+   Bossa Nova : 15
+   Science Fiction : 13
+   Rock And Roll : 12
+   Opera : 1
+
+Q5 - Durée moyenne d'un morceau : 6.56 min
+
+Q6 - Albums de Queen : ['Greatest Hits I', 'Greatest Hits II', 'News Of The World']
+
+Q7 - 10 artistes avec le plus d'albums :
+   Iron Maiden : 21
+   Led Zeppelin : 14
+   Deep Purple : 11
+   Metallica : 10
+   U2 : 10
+   Ozzy Osbourne : 6
+   Pearl Jam : 5
+   Faith No More : 4
+   Foo Fighters : 4
+   Lost : 4
+
+Q8 - 5 albums les plus longs :
+   Lost, Season 3 : 1177.76 min
+   Battlestar Galactica (Classic), Season 1 : 1170.23 min
+   Lost, Season 1 : 1080.92 min
+   Lost, Season 2 : 1054.83 min
+   Heroes, Season 1 : 996.34 min
+
+Q9 - Morceaux d'Iron Maiden : 213
+
+Q10 - 39 morceaux de « Brazilian Music » : ['A Banda', 'A Luz De Tieta', 'A Novidade', 'A Novidade (Live)', 'Admirável Gado Novo', 'Azul Da Cor Do Mar', 'Açai', 'Bye, Bye Brasil', 'Chocolate', 'Coração De Estudante', 'Esquinas', 'Fascinação', 'Filho Maravilha', 'Garota De Ipanema', 'Gostava Tanto De Você', 'Grito De Alerta', 'Madalena', 'Malandragem', 'Maria, Maria', 'Meu Bem-Querer', 'Nos Bailes Da Vida', 'Não Quero Dinheiro', 'Não Vou Ficar', 'O Bêbado e a Equilibrista', 'O Descobridor Dos Sete Mares', 'O Que É O Que É ?', 'Odara', 'Palco (Live)', 'Quanta (Live)', 'Sampa', 'Samurai', 'Selassiê', 'Sina', 'Sozinho', 'Taj Mahal', 'Tarde Em Itapoã', 'Vai Passar', 'Voce e Linda', 'Você']
+
+Q11 - 5 genres qui rapportent le plus :
+   Rock : 826.65
+   Latin : 382.14
+   Metal : 261.36
+   Alternative & Punk : 241.56
+   TV Shows : 93.53
+
+Q12 - 5 artistes qui rapportent le plus :
+   Iron Maiden : 138.6
+   U2 : 105.93
+   Metallica : 90.09
+   Led Zeppelin : 86.13
+   Lost : 81.59
+
